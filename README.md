@@ -1,5 +1,11 @@
 # Vestrionis (vestrionis.io)
 
+## Available in Bitget Wallet
+
+Vestrionis is listed in the **Bitget Wallet DApp Store** (listing ID 39048). Open the live dApp with your own wallet via the quick-open page: https://vestrionis.io/wallets.html
+
+This is an organic DApp Store listing, not a partnership, sponsorship or endorsement by Bitget Wallet.
+
 **Vestrionis** is an on-chain capital platform built on decentralised smart contract execution, automated treasury distribution and NFT-based claim receipts. Its three products - **Reserve**, **Vector** and **Stake** - operate across Ethereum, Base and Solana.
 
 **Vestria (VRIA)** is the utility token for **Proof of Clarity** on BNB Smart Chain - fixed supply of 1,000,000,000 VRIA, owner-less token contract (no mint, no pause, no blacklist, no upgrade path), verified source code, single PancakeSwap V3 VRIA/USDC market and a static six-band demand ladder.
